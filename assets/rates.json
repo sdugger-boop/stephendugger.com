@@ -2,11 +2,11 @@
   "benchmarks": {
     "EFFR": {
       "value": 3.89,
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     },
     "SOFR": {
-      "value": 4.03,
-      "date": "2026-11-30"
+      "value": 3.99,
+      "date": "2026-12-02"
     }
   },
   "products": [
@@ -22,7 +22,7 @@
       "rate": 5.39,
       "benchmark": "EFFR",
       "benchmark_value": 3.89,
-      "benchmark_date": "2026-11-30",
+      "benchmark_date": "2026-12-02",
       "spread": 1.5
     },
     {
@@ -37,7 +37,7 @@
       "rate": 4.89,
       "benchmark": "EFFR",
       "benchmark_value": 3.89,
-      "benchmark_date": "2026-11-30",
+      "benchmark_date": "2026-12-02",
       "spread": 1.0
     },
     {
@@ -52,7 +52,7 @@
       "rate": 4.64,
       "benchmark": "EFFR",
       "benchmark_value": 3.89,
-      "benchmark_date": "2026-11-30",
+      "benchmark_date": "2026-12-02",
       "spread": 0.75
     },
     {
@@ -64,10 +64,10 @@
       "verified": "2026-10-12",
       "confidence": "reported",
       "note": "Schwab prices PAL as SOFR plus a spread set at origination. This spread is third-party reported (sources conflict, 3.75% to 4.40%). Confirm with Schwab.",
-      "rate": 7.78,
+      "rate": 7.74,
       "benchmark": "SOFR",
-      "benchmark_value": 4.03,
-      "benchmark_date": "2026-11-30",
+      "benchmark_value": 3.99,
+      "benchmark_date": "2026-12-02",
       "spread": 3.75
     },
     {
@@ -79,10 +79,10 @@
       "verified": "2026-10-12",
       "confidence": "reported",
       "note": "Third-party reported spread. Confirm with Schwab.",
-      "rate": 5.78,
+      "rate": 5.74,
       "benchmark": "SOFR",
-      "benchmark_value": 4.03,
-      "benchmark_date": "2026-11-30",
+      "benchmark_value": 3.99,
+      "benchmark_date": "2026-12-02",
       "spread": 1.75
     },
     {
@@ -119,5 +119,5 @@
       "rate": 10.325
     }
   ],
-  "built_utc": "2026-12-02T12:48Z"
+  "built_utc": "2026-12-03T16:57Z"
 }
