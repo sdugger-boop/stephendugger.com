@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Way Out | Stephen Dugger</title>
-<meta name="description" content="The three conditions for leaving a paycheck: twelve months of real side income that covers your bills, six months in reserve, and health coverage. See where you stand on each. Nothing you enter leaves your browser.">
+<meta name="description" content="The three conditions for leaving a job: the date that locks in what you've earned, a cash reserve, and the next job in hand. See where you stand on each. Nothing you enter leaves your browser.">
 <link rel="canonical" href="https://stephendugger.com/tools/the-way-out/">
 <meta property="og:site_name" content="Stephen Dugger">
 <meta property="og:title" content="The Way Out | Stephen Dugger">
-<meta property="og:description" content="The three conditions for leaving a paycheck: twelve months of real side income that covers your bills, six months in reserve, and health coverage. See where you stand on each. Nothing you enter leaves your browser.">
+<meta property="og:description" content="The three conditions for leaving a job: the date that locks in what you've earned, a cash reserve, and the next job in hand. See where you stand on each. Nothing you enter leaves your browser.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://stephendugger.com/tools/the-way-out/">
 <meta property="og:image" content="https://stephendugger.com/assets/card.jpg">
@@ -33,7 +33,7 @@
 <div class="page-head"><div class="wrap narrow">
   <div class="eyebrow">Tool · The Way Out</div>
   <h1>Decide when you get to leave<br><em>before you want to.</em></h1>
-  <p class="sub">Most exit plans die one of two ways: you quit on a feeling and the side income has to pay the mortgage before it's ready, or "enough" never gets a number and the date keeps sliding. The fix is a rule written in advance. This is the one I run my own exit on: three conditions, all true at once.</p>
+  <p class="sub">Most exit plans die one of two ways: you quit on a feeling and walk away from what you'd earned, or you wait for a side business to replace your salary and the date keeps sliding. The fix is a rule written in advance. This is the one I run my own exit on: three conditions, all true at once.</p>
 </div></div>
 
 <section><div class="wrap narrow prose">
@@ -45,17 +45,17 @@
       <div class="field">
         <label for="spend">Monthly spending, after tax</label>
         <input type="number" id="spend" min="0" step="10">
-        <small>Everything you spend in a typical month. Your bills, not your salary.</small>
+        <small>Everything you spend in a typical month, at the place you're moving to if you're moving. Your bills, not your salary.</small>
       </div>
       <div class="field">
-        <label for="health">Health insurance on your own, monthly</label>
-        <input type="number" id="health" min="0" step="10">
-        <small>What it would cost without an employer. Often the line item people forget.</small>
+        <label for="health">Health insurance the next job won't cover, monthly</label>
+        <input type="number" id="health" min="0" step="10" value="0">
+        <small>Zero if the new job's plan covers you. Often the line item people forget.</small>
       </div>
       <div class="field">
-        <label for="tax">Tax on self-employment income, all-in %</label>
-        <input type="number" id="tax" min="0" max="60" step="1" value="27">
-        <small>Federal, state and self-employment tax together. 25 to 30% is a rough range; yours depends on your state and deductions.</small>
+        <label for="tax">Tax on the new pay, all-in %</label>
+        <input type="number" id="tax" min="0" max="60" step="1" value="25">
+        <small>Federal, state, Social Security and Medicare together. 22 to 30% is a rough range for a salary; yours depends on your state and deductions.</small>
       </div>
       <div class="field">
         <label for="rmonths">Months of bills to hold in reserve</label>
@@ -66,22 +66,30 @@
     <div class="sublabel">Where you stand</div>
     <div class="fields">
       <div class="field">
-        <label for="t12">Side income actually received, last 12 months</label>
-        <input type="number" id="t12" min="0" step="100" value="0">
-        <small>Money that arrived, before tax. Not invoices, not projections, not one good month times twelve.</small>
+        <label for="mark">The date you reach your mark</label>
+        <input type="date" id="mark">
+        <small>The date that locks in what you've earned: a pension's vesting or service step, retiree health, a stock vest. For CalPERS, the <a class="inline" href="/tools/calpers-leave-date/">CalPERS Leave Date</a> tool finds it.</small>
+      </div>
+      <div class="field">
+        <label class="check"><input type="checkbox" id="nomark"> <span>I have no mark to wait for</span></label>
       </div>
       <div class="field">
         <label for="reserve">Cash in reserve now</label>
         <input type="number" id="reserve" min="0" step="100" value="0">
         <small>Separate from your sinking fund. The <a class="inline" href="/tools/reserve-builder/">Reserve Builder</a> helps with both.</small>
       </div>
+      <div class="field">
+        <label for="offer">The next job's pay, per year, before tax</label>
+        <input type="number" id="offer" min="0" step="1000" value="0">
+        <small>From an offer you actually hold. Not a posting, not a range you hope for.</small>
+      </div>
       <div class="field full">
-        <label class="check"><input type="checkbox" id="covered"> <span>Health coverage is arranged for after I leave (a plan chosen, a spouse's plan, or similar)</span></label>
+        <label class="check"><input type="checkbox" id="written"> <span>The offer is in writing, with a start date</span></label>
       </div>
     </div>
 
-    <div class="sublabel">Your engines (optional)</div>
-    <p class="small">The income has to come from somewhere. List what you're building or could build, and run each one through three tests. For the full math on one engine, use <a class="inline" href="/tools/engine-economics/">Engine Economics</a>.</p>
+    <div class="sublabel">Side income (optional, and not part of the rule)</div>
+    <p class="small">A side business doesn't have to be ready for you to leave. If one pays, it fills the reserve faster or lowers the pay the next job has to clear. List what you're building and run each one through three tests. For the full math on one, use <a class="inline" href="/tools/engine-economics/">Engine Economics</a>.</p>
     <table>
       <thead><tr><th style="width:34%">Engine</th><th>Uses what you already have?</th><th class="r">Hours to win a customer</th><th>Income</th><th></th></tr></thead>
       <tbody id="engines"></tbody>
@@ -98,7 +106,7 @@
   <div class="result" id="result" aria-live="polite">
     <div class="big">
       <div><div class="n gold" id="rScore">0 of 3</div><div class="l">Conditions met</div></div>
-      <div><div class="n" id="rBills">$0</div><div class="l">Your bills number, per year</div></div>
+      <div><div class="n" id="rBills">$0</div><div class="l">The pay the next job has to clear, per year</div></div>
     </div>
     <p id="rVerdict"></p>
     <div class="gauge" id="gauge"></div>
@@ -108,7 +116,7 @@
   </div>
 
   <div class="prose" style="margin-top:34px">
-    <p class="small">Where the rule comes from: the shape is the Barbell. Keep the safe job on one end and build something that earns without your hours on the other. The leverage idea is Naval Ravikant's, and the name is Nassim Taleb's; I wrote my version into Chapter 11 of <a class="inline" href="/press/"><em>Root Access</em></a>. Living it sharpened the trigger: replace your bills, not your salary; demand twelve months of real income, not one good month; and write the reserve and health coverage into the rule, because implicit is where plans break.</p>
+    <p class="small">Where the rule comes from: the shape is the Barbell. Keep the safe job on one end and build something that earns without your hours on the other. The leverage idea is Naval Ravikant's, and the name is Nassim Taleb's; I wrote my version into Chapter 11 of <a class="inline" href="/press/"><em>Root Access</em></a>. Living it changed the trigger. My first version demanded twelve months of side income that covered my bills. I dropped that condition. A side business is a bet with no date on it, and a job offer is something I can go out and get. The side income still matters, as upside: it fills the reserve faster. What stayed is the part that protects me either way: don't walk away from what you've earned, hold the reserve, and have the next paycheck in writing before you leave this one.</p>
     <p class="small">This is a planning tool, not tax, legal or financial advice. Run the numbers that matter with someone who can see your whole situation.</p>
   </div>
 
@@ -148,14 +156,31 @@
       '<div class="status ' + (met ? 'met' : 'not') + '">' + statusText + '</div></div>';
   }
 
+  function isoToday() {
+    const d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  function monthsBetween(a, b) {
+    const [ay, am, ad] = a.split('-').map(Number), [by, bm, bd] = b.split('-').map(Number);
+    return Math.max(0, (by - ay) * 12 + (bm - am) + (bd > ad ? 1 : 0));
+  }
+  function niceDate(s) {
+    const [y, m, d] = s.split('-').map(Number);
+    return new Date(y, m - 1, d).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+  }
+
   let lastText = '';
   function run() {
     const spend = T.pos('spend'), health = T.pos('health'), tax = Math.min(60, T.pos('tax'));
-    const rmonths = parseInt($('rmonths').value, 10), t12 = T.pos('t12'), reserve = T.pos('reserve'), covered = $('covered').checked;
+    const rmonths = parseInt($('rmonths').value, 10), reserve = T.pos('reserve'), offer = T.pos('offer');
+    const written = $('written').checked, nomark = $('nomark').checked, mark = $('mark').value;
     const monthly = spend + health;
     const billsYear = monthly * 12 / (1 - tax / 100);
     const reserveTarget = monthly * rmonths;
-    const c1 = billsYear > 0 && t12 >= billsYear, c2 = reserveTarget > 0 && reserve >= reserveTarget, c3 = covered;
+    const today = isoToday();
+    const c1 = nomark || (mark !== '' && mark <= today);
+    const c2 = reserveTarget > 0 && reserve >= reserveTarget;
+    const c3 = written && billsYear > 0 && offer >= billsYear;
     const score = [c1, c2, c3].filter(Boolean).length;
 
     $('result').classList.add('show');
@@ -168,17 +193,28 @@
     $('rBills').textContent = T.fmt(billsYear);
     $('rVerdict').innerHTML = score === 3
       ? '<strong>All three are true.</strong> By this rule, the math says you can go. The rule doesn\'t make the decision for you; it tells you the decision is now safe to make.'
-      : '<strong>Not yet.</strong> That\'s the rule doing its job. It keeps the side income from having to pay the mortgage before it\'s ready.';
+      : '<strong>Not yet.</strong> That\'s the rule doing its job. It keeps you from walking away from what you\'ve earned, or landing with nothing under you.';
 
+    let markSub, markFrac, markStatus;
+    if (nomark) { markSub = 'No mark to wait for'; markFrac = 1; markStatus = 'MET'; }
+    else if (mark === '') { markSub = 'No date entered'; markFrac = 0; markStatus = 'NOT YET'; }
+    else if (c1) { markSub = 'Reached ' + niceDate(mark); markFrac = 1; markStatus = 'MET'; }
+    else { const mo = monthsBetween(today, mark); markSub = niceDate(mark) + ', ' + mo + ' month' + (mo === 1 ? '' : 's') + ' away'; markFrac = 0; markStatus = mo + ' MO'; }
+
+    const offerSub = (offer > 0 ? T.fmt(offer) : 'No offer') + ' of ' + T.fmt(billsYear) + ' a year' + (offer > 0 && !written ? ', not in writing yet' : '');
     $('gauge').innerHTML =
-      bar('1 · Twelve months of side income covers your bills', T.fmt(t12) + ' of ' + T.fmt(billsYear) + ' a year', billsYear ? t12 / billsYear : 0, c1, c1 ? 'MET' : Math.round(billsYear ? t12 / billsYear * 100 : 0) + '%') +
+      bar('1 · You\'ve reached your mark', markSub, markFrac, c1, markStatus) +
       bar('2 · ' + rmonths + ' months of bills in reserve', T.fmt(reserve) + ' of ' + T.fmt(reserveTarget), reserveTarget ? reserve / reserveTarget : 0, c2, c2 ? 'MET' : Math.round(reserveTarget ? reserve / reserveTarget * 100 : 0) + '%') +
-      bar('3 · Health coverage arranged', covered ? 'Arranged' : 'Not arranged yet', covered ? 1 : 0, c3, c3 ? 'MET' : 'NOT YET');
+      bar('3 · The next job is in hand and covers your bills', offerSub, billsYear ? (written ? 1 : 0.5) * Math.min(1, offer / billsYear) : 0, c3, c3 ? 'MET' : (offer > 0 ? Math.round(Math.min(1, offer / billsYear) * 100) + '%' : 'NOT YET'));
 
-    const needMo = billsYear / 12, haveMo = t12 / 12;
-    $('rGap').innerHTML = c1
-      ? 'Your side income averages <strong>' + T.fmt(haveMo) + ' a month</strong> against <strong>' + T.fmt(needMo) + '</strong> needed.'
-      : 'To clear condition 1, side income has to average <strong>' + T.fmt(needMo) + ' a month</strong> before tax, every month, for a year. Over the last twelve months it averaged <strong>' + T.fmt(haveMo) + '</strong>, so the gap is <strong>' + T.fmt(needMo - haveMo) + ' a month</strong>.';
+    const gaps = [];
+    if (!c2) gaps.push('To clear condition 2, you need <strong>' + T.fmt(reserveTarget - reserve) + '</strong> more in cash.');
+    if (!c3) {
+      if (offer <= 0) gaps.push('Condition 3 needs an offer that pays at least <strong>' + T.fmt(billsYear) + ' a year</strong> before tax.');
+      else if (offer < billsYear) gaps.push('This offer is <strong>' + T.fmt(billsYear - offer) + ' a year</strong> short of your bills number. Cut the bills, negotiate the pay, or keep looking.');
+      if (offer > 0 && !written) gaps.push('Get it in writing with a start date. A verbal offer isn\'t a landing.');
+    }
+    $('rGap').innerHTML = gaps.join(' ') || 'The next job pays <strong>' + T.fmt(offer) + '</strong> against <strong>' + T.fmt(billsYear) + '</strong> needed.';
 
     const engines = [...tbody.children].map((tr) => {
       const s = tr.querySelectorAll('select'), f = tr.querySelectorAll('input');
@@ -187,25 +223,24 @@
     let eh = '', et = '';
     if (engines.length) {
       const steady = engines.filter((e) => e.type === 'steady');
-      eh = '<div class="label" style="margin:24px 0 0">Your engines</div><table><thead><tr><th>Engine</th><th>Uses what you have</th><th>Hours to win a customer</th><th>Income</th></tr></thead><tbody>' +
+      eh = '<div class="label" style="margin:24px 0 0">Your side income</div><table><thead><tr><th>Engine</th><th>Uses what you have</th><th>Hours to win a customer</th><th>Income</th></tr></thead><tbody>' +
         engines.map((e) => '<tr><td class="b">' + T.esc(e.name) + '</td><td>' + ({ yes: 'Yes', partly: 'Partly', no: 'No' })[e.uses] + '</td><td>' + (e.hours === null ? 'unknown' : e.hours) + '</td><td>' + (e.type === 'steady' ? 'Steady' : 'Lumpy') + '</td></tr>').join('') + '</tbody></table>' +
         '<p>' + (steady.length
-          ? 'Condition 1 needs income that arrives every month, so it\'s mostly the job of your steady engines (' + steady.map((e) => T.esc(e.name)).join(', ') + '). Treat lumpy ones as upside: if they pay, you leave sooner.'
-          : '<strong>Every engine you listed is lumpy.</strong> Lumpy income is fine as upside but can\'t reliably clear twelve months of bills. Finding one steady engine is the first problem to solve.') + '</p>' +
+          ? 'None of this is a condition. Your steady engines (' + steady.map((e) => T.esc(e.name)).join(', ') + ') are the ones that can fill the reserve faster or lower the pay the next job has to clear.'
+          : 'Every engine you listed is lumpy. That\'s fine here: side income is upside in this rule, not a condition.') + '</p>' +
         (engines.some((e) => e.hours !== null && e.hours >= 10) ? '<p>Watch the hours. If winning one customer takes more hours than that customer is worth, working harder only makes the loss bigger.</p>' : '');
-      et = '\n\nENGINES\n' + engines.map((e) => '- ' + e.name + ': uses what I have: ' + e.uses + '; hours to win a customer: ' + (e.hours === null ? 'unknown' : e.hours) + '; ' + e.type).join('\n');
+      et = '\n\nSIDE INCOME (upside, not a condition)\n' + engines.map((e) => '- ' + e.name + ': uses what I have: ' + e.uses + '; hours to win a customer: ' + (e.hours === null ? 'unknown' : e.hours) + '; ' + e.type).join('\n');
     }
     $('rEngines').innerHTML = eh;
 
     lastText =
       'MY BILLS NUMBER\n' +
-      'Monthly spending ' + T.fmt(spend) + ' + health on my own ' + T.fmt(health) + ' = ' + T.fmt(monthly) + '/mo\n' +
-      'Grossed up for ' + tax + '% tax: ' + T.fmt(billsYear) + ' a year (' + T.fmt(needMo) + '/mo before tax)\n\n' +
+      'Monthly spending ' + T.fmt(spend) + ' + health the next job won\'t cover ' + T.fmt(health) + ' = ' + T.fmt(monthly) + '/mo\n' +
+      'Grossed up for ' + tax + '% tax: ' + T.fmt(billsYear) + ' a year, the pay the next job has to clear\n\n' +
       'THE THREE CONDITIONS (' + score + ' of 3 met)\n' +
-      '1. Twelve months of side income covers my bills: ' + (c1 ? 'MET' : 'not yet') + ' (' + T.fmt(t12) + ' of ' + T.fmt(billsYear) + ')\n' +
+      '1. I\'ve reached my mark: ' + (c1 ? 'MET' : 'not yet') + ' (' + markSub + ')\n' +
       '2. ' + rmonths + ' months in reserve: ' + (c2 ? 'MET' : 'not yet') + ' (' + T.fmt(reserve) + ' of ' + T.fmt(reserveTarget) + ')\n' +
-      '3. Health coverage arranged: ' + (c3 ? 'MET' : 'not yet') + '\n\n' +
-      (c1 ? '' : 'Gap on condition 1: ' + T.fmt(needMo - haveMo) + ' a month\n') +
+      '3. The next job is in hand and covers my bills: ' + (c3 ? 'MET' : 'not yet') + ' (' + offerSub + ')' +
       et +
       '\n\nThe rule: leave when all three are true at once. Not before, and not on a feeling.';
   }
@@ -213,8 +248,10 @@
   T.wireKeep($('keep'), () => lastText, 'My Way Out: the three conditions');
   $('go').addEventListener('click', run);
   $('example').addEventListener('click', () => {
-    $('spend').value = 4600; $('health').value = 550; $('tax').value = 27; $('rmonths').value = '6';
-    $('t12').value = 31000; $('reserve').value = 18500; $('covered').checked = false;
+    const d = new Date(); d.setMonth(d.getMonth() + 14);
+    $('spend').value = 4600; $('health').value = 0; $('tax').value = 25; $('rmonths').value = '6';
+    $('mark').value = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-01'; $('nomark').checked = false;
+    $('reserve').value = 18500; $('offer').value = 78000; $('written').checked = true;
     tbody.innerHTML = '';
     addRow(['Bookkeeping clients (retainer)', 'yes', 6, 'steady']);
     addRow(['Freelance projects', 'partly', 12, 'lumpy']);
@@ -222,8 +259,8 @@
     $('result').scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
   $('clear').addEventListener('click', () => {
-    ['spend', 'health'].forEach((id) => { $(id).value = ''; }); $('tax').value = 27; $('rmonths').value = '6';
-    $('t12').value = 0; $('reserve').value = 0; $('covered').checked = false;
+    ['spend', 'mark'].forEach((id) => { $(id).value = ''; }); $('health').value = 0; $('tax').value = 25; $('rmonths').value = '6';
+    $('reserve').value = 0; $('offer').value = 0; $('written').checked = false; $('nomark').checked = false;
     tbody.innerHTML = ''; addRow(); $('result').classList.remove('show');
   });
 })();
