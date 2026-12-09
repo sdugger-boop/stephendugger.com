@@ -2,11 +2,11 @@
   "benchmarks": {
     "EFFR": {
       "value": 3.89,
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     },
     "SOFR": {
       "value": 3.91,
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     }
   },
   "products": [
@@ -22,7 +22,7 @@
       "rate": 5.39,
       "benchmark": "EFFR",
       "benchmark_value": 3.89,
-      "benchmark_date": "2026-12-04",
+      "benchmark_date": "2026-12-07",
       "spread": 1.5
     },
     {
@@ -37,7 +37,7 @@
       "rate": 4.89,
       "benchmark": "EFFR",
       "benchmark_value": 3.89,
-      "benchmark_date": "2026-12-04",
+      "benchmark_date": "2026-12-07",
       "spread": 1.0
     },
     {
@@ -52,7 +52,7 @@
       "rate": 4.64,
       "benchmark": "EFFR",
       "benchmark_value": 3.89,
-      "benchmark_date": "2026-12-04",
+      "benchmark_date": "2026-12-07",
       "spread": 0.75
     },
     {
@@ -67,7 +67,7 @@
       "rate": 7.66,
       "benchmark": "SOFR",
       "benchmark_value": 3.91,
-      "benchmark_date": "2026-12-04",
+      "benchmark_date": "2026-12-07",
       "spread": 3.75
     },
     {
@@ -82,7 +82,7 @@
       "rate": 5.66,
       "benchmark": "SOFR",
       "benchmark_value": 3.91,
-      "benchmark_date": "2026-12-04",
+      "benchmark_date": "2026-12-07",
       "spread": 1.75
     },
     {
@@ -119,5 +119,5 @@
       "rate": 10.325
     }
   ],
-  "built_utc": "2026-12-08T03:54Z"
+  "built_utc": "2026-12-09T01:05Z"
 }
